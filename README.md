@@ -1,51 +1,37 @@
-<h1 align="center">Erick · nytrek</h1>
+# Erick (nytrek)
 
-<p align="center">
-  <b>Cloud Security &amp; Pentesting · AWS / Azure · CTF player</b><br>
-  Monterrey, MX
-</p>
+I'm from Monterrey, Mexico, and I do offensive security. Mostly that means
+breaking things in CTFs and labs, then reading the vulnerable code until I can
+say exactly why it broke and what the fix is.
 
-<p align="center">
-  <a href="https://tryhackme.com/p/nitrox"><img src="https://img.shields.io/badge/TryHackMe-nitrox-212C42?logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
-  <a href="https://github.com/nytrek/security-writeups"><img src="https://img.shields.io/badge/Writeups-security--writeups-1F6FEB?logo=github&logoColor=white" alt="Writeups"></a>
-  <a href="https://guns.lol/nytrek"><img src="https://img.shields.io/badge/Links-guns.lol%2Fnytrek-8957E5" alt="Links"></a>
-</p>
+So far that has been web apps, networks and anything with a model inside it.
+Next on the list is cloud (AWS and Azure), with red teaming as the goal.
 
----
+## Writeups
 
-I focus on offensive security: figuring out how real systems break, then writing
-up the root cause and the fix. I keep a public set of CTF and lab writeups and
-I'm working toward cloud security and red teaming.
+Everything goes into [security-writeups](https://github.com/nytrek/security-writeups).
+The ones I'd point someone to first:
 
-### Currently
+- [Cypheron](https://github.com/nytrek/security-writeups/tree/main/tryhackme/cypheron) (Insane). A trojaned PyTorch model that runs code the moment the server loads it, and a second room where the model is never touched and the pipeline around it is the target.
+- [Operation Reroute](https://github.com/nytrek/security-writeups/tree/main/tryhackme/operation-reroute) (Hard). Announcing a more specific BGP prefix so a victim's DNS queries come to me instead of the real resolver.
+- [Frankesqwen](https://github.com/nytrek/security-writeups/tree/main/tryhackme/frankesqwen) (Hard). A flag memorized in an LLM's weights. Asking for it is refused; asking what the model can do leaks it.
+- [IronHold](https://github.com/nytrek/security-writeups/tree/main/tryhackme/ironhold) (Hard). Whitebox: default credentials, SQL injection, mass assignment, then RCE through Java deserialization.
 
-- Building [**security-writeups**](https://github.com/nytrek/security-writeups): source-level walkthroughs of CTF rooms and vulnerable labs (web, AI, networking), each one with root cause and remediation.
-- Playing CTFs on TryHackMe, and moving into HackTheBox and cloud security.
+Flags and room credentials are redacted. The method is all there.
 
-### Focus areas
+## Things I built
 
-- Web application exploitation (SQLi, SSTI, insecure deserialization, auth bypass)
-- Network attacks (BGP prefix hijacking, DNS interception and exfiltration)
-- AI / LLM security (prompt injection, model supply chain)
-- Cloud security (AWS, Azure)
-- Privilege escalation and post-exploitation
+- [spicetify-nebula](https://github.com/nytrek/spicetify-nebula): a glass theme for Spotify that takes its colors from the album cover, with karaoke-style lyrics.
+- [mapache](https://github.com/nytrek/mapache): a terminal tool for Windows that frees up space, uninstalls programs cleanly, audits security settings and applies hardening you can undo. Python, no dependencies, English and Spanish.
+- [caelestia-autoinstall](https://github.com/nytrek/caelestia-autoinstall): unattended installer for the Caelestia dots (Hyprland + Quickshell) on Arch-based distros.
+- [subnet-calculator](https://github.com/nytrek/subnet-calculator): IPv4 subnetting in the terminal, showing the magic-number steps instead of only the answer.
 
-### Toolbox
+## What I use
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?logo=burpsuite&logoColor=white" alt="Burp Suite">
-  <img src="https://img.shields.io/badge/Nmap-4682B4?logo=nmap&logoColor=white" alt="Nmap">
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white" alt="Wireshark">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white" alt="Azure">
-</p>
+Linux with Hyprland, Bash and Python for almost everything, and Burp Suite,
+Nmap and Wireshark when something has to be taken apart.
 
-### Find me
+## Elsewhere
 
-- TryHackMe — https://tryhackme.com/p/nitrox
-- Writeups — https://github.com/nytrek/security-writeups
-- Links — https://guns.lol/nytrek
+- TryHackMe: [nitrox](https://tryhackme.com/p/nitrox)
+- Other links: [guns.lol/nytrek](https://guns.lol/nytrek)
